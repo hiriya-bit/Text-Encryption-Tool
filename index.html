@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Text Encryption</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Text Encryption Tool</h1>
+
+<textarea id="text" placeholder="Enter your text"></textarea>
+
+<input type="password" id="key" placeholder="Enter Secret Key">
+
+<select id="algorithm">
+<option value="AES">AES</option>
+<option value="DES">DES</option>
+</select>
+
+<div class="buttons">
+<button onclick="encrypt()">Encrypt</button>
+<button onclick="decrypt()">Decrypt</button>
+<button onclick="copyText()">Copy</button>
+<button onclick="clearText()">Clear</button>
+</div>
+
+<textarea id="output" placeholder="Output" readonly></textarea>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
